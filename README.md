@@ -1,6 +1,7 @@
 # QuantumCrypto.dev Post-Quantum Crypto Tracker — Remote MCP Server
 
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/dev.quantumcrypto/pqc-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/dev.quantumcrypto/pqc-tracker)
+[![mcptry](https://mcptry.com/badge/dev.quantumcrypto/pqc-tracker)](https://mcptry.com/servers/dev.quantumcrypto/pqc-tracker)
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=QuantumCrypto.dev&connectorUrl=https%3A%2F%2Fwww.quantumcrypto.dev%2Fmcp)
 
 Public documentation, client setup configurations, and Official MCP Registry metadata (`dev.quantumcrypto/pqc-tracker`) for the hosted read-only Streamable HTTP MCP server at **`https://www.quantumcrypto.dev/mcp`**.
