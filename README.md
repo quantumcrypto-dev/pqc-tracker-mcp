@@ -39,17 +39,19 @@ curl -sS -X POST https://www.quantumcrypto.dev/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/list"}'
 ```
 
-## Available Read-Only Tools (7)
+## Available Read-Only Tools (9)
 
 | Tool | Purpose |
 | --- | --- |
-| `list_coins` | List, filter (`kind`, `holderCanUsePqToday`, `query`), or side-by-side compare (`ids`) all 85 tracked cryptocurrencies and blockchains. |
+| `list_coins` | List, filter (`kind`, `holderCanUsePqToday`, `query`), or side-by-side compare (`ids`) all 128 tracked cryptocurrencies and blockchains. |
 | `get_coin_status` | Full per-coin audit: live mainnet post-quantum signature availability, migration stage, caveats, primary sources, and verification date. |
-| `list_wallets` | List, filter (`category`, `status`, `query`), or side-by-side compare (`ids`) all 44 tracked hardware wallets, software wallets, custodians, and exchanges. |
+| `list_wallets` | List, filter (`category`, `status`, `query`), or side-by-side compare (`ids`) all 70 tracked hardware wallets, software wallets, custodians, and exchanges (including per-action PQ capability and legacy-key revocation matrices). |
 | `get_wallet_status` | Full per-wallet/custodian audit: live PQ signing support, custody model, address-reuse hygiene, roadmap, and primary sources. |
 | `list_proposals` | List and filter all 27 cross-chain post-quantum protocol proposals (BIPs, EIPs, ZIPs, SIMDs, BEPs, AIPs, CIPs, TIPs) by chain or lifecycle status. |
-| `get_web_tls_status` | Direct OpenSSL 3.5.5 TLS handshake measurements for 100 crypto web domains + 30 Exchange REST API & Blockchain Public RPC endpoints (hybrid `X25519MLKEM768` and 15 Mar 2027 P-256 CA distrust exposure). |
-| `get_pqc_overview` | Aggregate ecosystem snapshot across coins, wallets, Stage 0–3 readiness tiers, web/API TLS summaries, and Q-Day logical-qubit benchmarks. |
+| `get_web_tls_status` | Direct OpenSSL 3.5.5 TLS handshake measurements for 100 crypto web domains + 50 Exchange REST API, Blockchain Public RPC & Wallet backend endpoints (hybrid `X25519MLKEM768` and 15 Mar 2027 P-256 CA distrust exposure). |
+| `get_mainnet_proofs` | Reproducible live mainnet post-quantum cryptographic proofs across 26 chains (11 tx-verified, OpenSSL 3.5.5 FIPS 204 math checks, measured byte sizes, and copyable curl reproducers). |
+| `get_btc_exposure` | Live full-node Bitcoin exposed-supply telemetry across all 8 script types, whale concentration tiers, and 10 Esplora-checked public reserves. |
+| `get_pqc_overview` | Aggregate ecosystem snapshot across 128 coins, 70 wallets, Stage 0–3 readiness tiers, 26-chain proofs, Bitcoin exposure, 150 web/API TLS scans, and Q-Day qubit-estimate benchmarks. |
 
 ## Scope & Data Principles
 
