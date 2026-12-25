@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.quantumcrypto/pqc-tracker",
   "title": "QuantumCrypto.dev Post-Quantum Crypto Tracker",
-  "description": "Primary-sourced PQC readiness: 128 coins, 70 wallets, 26 mainnet proofs & 150 TLS scans",
-  "version": "1.3.0",
+  "description": "Primary-sourced PQC readiness: 128 coins, 71 wallets, 26 proofs, 22 deadlines & 150 TLS scans",
+  "version": "1.4.0",
   "websiteUrl": "https://www.quantumcrypto.dev/data/#mcp",
   "repository": {
     "url": "https://github.com/quantumcrypto-dev/pqc-tracker-mcp",
