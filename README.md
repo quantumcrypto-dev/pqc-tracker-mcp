@@ -3,6 +3,8 @@
 [![Glama MCP Connector](https://glama.ai/mcp/connectors/dev.quantumcrypto/pqc-tracker/badges/score.svg)](https://glama.ai/mcp/connectors/dev.quantumcrypto/pqc-tracker)
 [![mcptry](https://mcptry.com/badge/dev.quantumcrypto/pqc-tracker)](https://mcptry.com/servers/dev.quantumcrypto/pqc-tracker)
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=QuantumCrypto.dev&connectorUrl=https%3A%2F%2Fwww.quantumcrypto.dev%2Fmcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/quantumcrypto-dev-data-df93d476/badge.svg)](https://www.tensorblock.co/mcp/servers/quantumcrypto-dev-data-df93d476)
+
 
 Public documentation, client setup configurations, and Official MCP Registry metadata (`dev.quantumcrypto/pqc-tracker`) for the hosted read-only Streamable HTTP MCP server at **`https://www.quantumcrypto.dev/mcp`**.
 
