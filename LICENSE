@@ -1,4 +1,4 @@
-MIT License (Documentation & Configuration Snippets)
+MIT License
 
 Copyright (c) 2026 QuantumCrypto.dev
 
@@ -19,9 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Data License:
-Datasets served via https://www.quantumcrypto.dev/mcp and
-https://www.quantumcrypto.dev/data/ are licensed under CC BY 4.0
-(https://creativecommons.org/licenses/by/4.0/).

@@ -62,5 +62,5 @@ curl -sS -X POST https://www.quantumcrypto.dev/mcp \
 
 ## License
 
-- Documentation and configuration snippets in this repository: MIT License.
-- Underlying datasets served by `https://www.quantumcrypto.dev/mcp` and `https://www.quantumcrypto.dev/data/`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution to QuantumCrypto.dev.
+- Documentation and configuration snippets in this repository: [MIT License](LICENSE).
+- Underlying datasets served by `https://www.quantumcrypto.dev/mcp` and `https://www.quantumcrypto.dev/data/`: [CC BY 4.0](LICENSE-DATA.md) ([creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0/)) with attribution to QuantumCrypto.dev.
